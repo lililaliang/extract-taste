@@ -1,0 +1,155 @@
+{
+  "source": "./reference/index.html",
+  "target": "./application/index.html",
+  "viewports": [
+    [
+      390,
+      844
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1440,
+      900
+    ]
+  ],
+  "roles": [
+    {
+      "id": "brand",
+      "scene": "navigation",
+      "name": "Museum name",
+      "kind": "text",
+      "source": "header .guide-mast>a",
+      "target": "header .atlas-mast>a",
+      "sourceRegion": "#sky-navigation"
+    },
+    {
+      "id": "menu",
+      "scene": "navigation",
+      "name": "Menu toggle",
+      "kind": "text",
+      "source": "button[data-menu]",
+      "target": "button[data-menu]",
+      "sourceRegion": "#sky-navigation"
+    },
+    {
+      "id": "eyebrow",
+      "scene": "arrival",
+      "name": "Gallery label",
+      "kind": "text",
+      "source": ".guide-arrival .guide-kicker",
+      "target": ".atlas-arrival .atlas-kicker",
+      "sourceRegion": "#sky-arrival"
+    },
+    {
+      "id": "title",
+      "scene": "arrival",
+      "name": "Arrival title",
+      "kind": "text",
+      "source": "h1",
+      "target": "h1",
+      "sourceRegion": "#sky-arrival"
+    },
+    {
+      "id": "intro",
+      "scene": "arrival",
+      "name": "Introduction",
+      "kind": "text",
+      "source": ".guide-intro",
+      "target": ".atlas-intro",
+      "sourceRegion": "#sky-arrival"
+    },
+    {
+      "id": "grid",
+      "scene": "stops",
+      "name": "Gallery grid",
+      "kind": "box",
+      "source": ".guide-grid",
+      "target": ".atlas-grid",
+      "sourceRegion": "#sky-stops",
+      "compare": [
+        "width",
+        "padding-left",
+        "padding-top",
+        "row-gap",
+        "column-gap"
+      ]
+    },
+    {
+      "id": "period",
+      "scene": "stops",
+      "name": "Gallery stop label",
+      "kind": "text",
+      "source": "article:first-child small",
+      "target": "article:first-child small",
+      "sourceRegion": "#sky-stops"
+    },
+    {
+      "id": "description",
+      "scene": "stops",
+      "name": "Gallery description",
+      "kind": "text",
+      "source": "article:first-child p",
+      "target": "article:first-child p",
+      "sourceRegion": "#sky-stops"
+    },
+    {
+      "id": "question",
+      "scene": "access",
+      "name": "Visitor question",
+      "kind": "text",
+      "source": "summary",
+      "target": "summary",
+      "sourceRegion": "#sky-access"
+    },
+    {
+      "id": "disclosure",
+      "scene": "access",
+      "name": "Question disclosure",
+      "kind": "box",
+      "source": "details",
+      "target": "details",
+      "sourceRegion": "#sky-access",
+      "compare": [
+        "width",
+        "padding-left",
+        "padding-top",
+        "row-gap",
+        "column-gap"
+      ]
+    },
+    {
+      "id": "title",
+      "scene": "exit",
+      "name": "Final heading",
+      "kind": "text",
+      "source": "footer h2",
+      "target": "footer h2",
+      "sourceRegion": "#sky-exit"
+    },
+    {
+      "id": "return",
+      "scene": "exit",
+      "name": "Return link",
+      "kind": "text",
+      "source": "footer a",
+      "target": "footer a",
+      "sourceRegion": "#sky-exit"
+    }
+  ],
+  "interactionEntry": {
+    "url": "./study/index.html?view=reference#navigation",
+    "frame": "#reference-frame",
+    "control": "button[data-menu]",
+    "attribute": "aria-expanded",
+    "before": "false",
+    "after": "true"
+  },
+  "captureRegions": "captures",
+  "motionEntry": {
+    "url": "./study/index.html?view=recording#navigation",
+    "selector": "#media video"
+  }
+}

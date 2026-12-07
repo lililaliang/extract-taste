@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Eastbank gallery · Component study</title><style>:root{--taste-ground:#f6f1e6;--taste-ink:#1b2843;--taste-night:#18253c;--taste-gold:#f2ca7b;--taste-surface:#e8e2d5;--taste-sans:Arial,sans-serif;--taste-heading:Georgia,serif;--taste-code:"Courier New",monospace;--canvas:#e0e1dc}</style><script defer src="../../../canvas/canvas.js"></script></head><body>
+<!--
+Taste · Eastbank gallery
+Source: Locally authored Eastbank Planetarium visitor guide, captured December 6, 2026. Source artwork is original to this example.
+Feels: A dark drawing room opens onto a simple printed exhibition guide.
+Rules:
+ - Set the entrance title in Georgia at 64/66.56px on desktop and 39/40.56px on phones.
+ - Pair the 12/18px monospaced gallery label with a 16/24px sans-serif exhibit note.
+ - Use cold navy #18253c behind the chart, with #f2ca7b for astronomical marks.
+ - Keep three desktop stops separated by 20px, and stack them with a 10px gap on phones.
+Swaps: Both guides use Georgia, Arial and Courier New with local system fallbacks.
+Avoid: Highly saturated exhibit walls, condensed body copy and heavy title weights.
+-->
+<template id="source" data-name="Source · Eastbank gallery" data-w="400" data-x="444" data-y="0"><style>:host{display:block;color:var(--taste-ink);background:var(--taste-ground);font:16px/1.5 var(--taste-sans)}section{padding:24px}h2{font:400 32px/1.15 var(--taste-heading);margin:0 0 12px}p{margin:0}img{display:block;width:100%}button,summary{font:inherit} :focus-visible{outline:2px solid #b86f34}</style><img src="source.webp" alt="Eastbank Planetarium exhibition homepage"></template><template id="palette" data-name="Palette · Ink and paper" data-w="380" data-x="0" data-y="0"><style>:host{display:block;color:var(--taste-ink);background:var(--taste-ground);font:16px/1.5 var(--taste-sans)}section{padding:24px}h2{font:400 32px/1.15 var(--taste-heading);margin:0 0 12px}p{margin:0}img{display:block;width:100%}button,summary{font:inherit} :focus-visible{outline:2px solid #b86f34}</style><section><h2>After dusk</h2><p style="height:50px;background:linear-gradient(90deg,#18253c 0 30%,#f6f1e6 30% 60%,#e8e2d5 60% 86%,#f2ca7b 86%);"></p><p><span style="font:12px/18px var(--taste-code)">#18253C · Chart background<br>#1B2843 · Text on paper<br>#F6F1E6 · Page ground<br>#E8E2D5 · Gallery cards<br>#ECE9E0 · Access notes<br>#F2CA7B · Star marks</span></p></section></template><template id="fonts" data-name="Fonts · Reading and coordinates" data-w="380" data-x="868" data-y="0"><style>:host{display:block;color:var(--taste-ink);background:var(--taste-ground);font:16px/1.5 var(--taste-sans)}section{padding:24px}h2{font:400 32px/1.15 var(--taste-heading);margin:0 0 12px}p{margin:0}img{display:block;width:100%}button,summary{font:inherit} :focus-visible{outline:2px solid #b86f34}</style><section><h2>Georgia</h2><p>Georgia 400 for the room titles.<br><span style="font-family:Arial,sans-serif">Arial 400 for notes; <b>700 for questions.</b></span></p><p style="font:12px/18px var(--taste-code)">COURIER NEW 400 · RA 05H 32M</p></section></template><template id="type-scale" data-name="Type scale · Entrance and labels" data-w="400" data-x="0" data-y="360"><style>:host{display:block;color:var(--taste-ink);background:var(--taste-ground);font:16px/1.5 var(--taste-sans)}section{padding:24px}h2{font:400 32px/1.15 var(--taste-heading);margin:0 0 12px}p{margin:0}img{display:block;width:100%}button,summary{font:inherit} :focus-visible{outline:2px solid #b86f34}</style><section><h2 style="font-size:39px">The tabletop loom</h2><p style="font:12px/18px var(--taste-code)">39 / 40.56 · PHONE ENTRANCE</p><p style="font:400 25px/30px var(--taste-heading);margin-top:12px">Boat shuttle</p><p style="font:12px/18px var(--taste-code)">25 / 30 · EXHIBIT TITLE</p><p style="margin:12px 0 0;font:16px/24px var(--taste-sans)">An observation from the gallery.</p><p style="font:12px/18px var(--taste-code)">16 / 24 · READING NOTE</p></section></template><template id="signature" data-name="Signature · A sky chart" data-w="380" data-x="444" data-y="360"><style>:host{display:block;color:var(--taste-ink);background:var(--taste-ground);font:16px/1.5 var(--taste-sans)}section{padding:24px}h2{font:400 32px/1.15 var(--taste-heading);margin:0 0 12px}p{margin:0}img{display:block;width:100%}button,summary{font:inherit} :focus-visible{outline:2px solid #b86f34}</style><section style="background:#18253c;color:#f6f1e6;"><p style="font:12px/18px var(--taste-code)">GALLERY GUIDE</p><h2>Finding the Moon</h2><svg viewBox="0 0 200 75" width="170" aria-label="Drawing of a lunar arc"><g fill="none" stroke="#f2ca7b"><circle cx="100" cy="37" r="32"/><path d="M102 5q-43 32 0 64"/></g></svg></section></template><template id="application" data-name="Application · Weaving kit" data-w="380" data-x="868" data-y="360"><style>:host{display:block;color:var(--taste-ink);background:var(--taste-ground);font:16px/1.5 var(--taste-sans)}section{padding:24px}h2{font:400 32px/1.15 var(--taste-heading);margin:0 0 12px}p{margin:0}img{display:block;width:100%}button,summary{font:inherit} :focus-visible{outline:2px solid #b86f34}</style><section><h2>Choose a yarn pair</h2><fieldset style="border:0;padding:0;margin:0"><legend>Sampler palette</legend><label><input type="radio" name="chart" checked> Ochre and oat</label><br><label><input type="radio" name="chart"> Indigo and flax</label></fieldset></section></template><style>
+.specimen-nav{position:fixed;z-index:5;top:8px;left:12px}
+.specimen-nav select{max-width:calc(100vw - 24px);border:1px solid #9fa5a5;border-radius:4px;background:#f6f1e6;color:#1b2843;padding:5px 7px;font:13px/1.3 Arial,sans-serif}
+@media(max-width:500px){.tc-item .tc-frame{max-width:calc(100vw - 64px)}}
+</style>
+<script>
+const route = new URL(location.href);
+if (!route.searchParams.has('solo')) {
+  const select = document.createElement('select');
+  select.setAttribute('aria-label', 'Go to a component');
+  const choose = new Option('Go to a component', '');
+  choose.disabled = true;
+  select.add(choose);
+  for (const piece of document.querySelectorAll('template[data-name]')) {
+    select.add(new Option(piece.dataset.name, piece.id));
+  }
+  select.value = route.searchParams.get('focus') || '';
+  select.onchange = () => {
+    route.searchParams.set('focus', select.value);
+    location.assign(route.href);
+  };
+  const nav = document.createElement('div');
+  nav.className = 'specimen-nav';
+  nav.append(select);
+  document.body.append(nav);
+}
+</script></body></html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page study</title>
+<link rel="stylesheet" href="board.css">
+<!-- Optional: <script src="measurements.js" defer></script> -->
+<script src="scenes.js" defer></script>
+<script src="evidence.js" defer></script>
+<script src="board.js" defer></script>
+</head>
+<body class="study-shell">
+<header class="mast"><h1>Page study</h1><div class="steps" role="group" aria-label="Study steps">
+      <button id="interactive" data-step="1" type="button">01 <span>Reference</span></button>
+      <button id="layout" data-step="2" type="button">02 <span>Study</span></button>
+      <button id="apply" data-step="3" type="button">03 <span>Application</span></button>
+    </div><a id="original" target="_blank" rel="noopener" hidden>Original site ↗</a></header>
+<main>
+  <p id="empty" hidden>Add observed scenes to scenes.js to open the board.</p>
+  <div class="board" hidden>
+    <div class="index-bar"><label class="mobile-index-label" for="scene-picker">Section</label><select id="scene-picker" class="mobile-index"></select><button type="button" id="scene-previous">Previous</button><button type="button" id="scene-next">Next</button></div>
+    <div class="workspace"><aside class="outline"><h2 id="outline-title">Page order</h2><nav aria-labelledby="outline-title"></nav></aside>
+    <article>
+      <div class="scene-tools">        <label class="device-label"><span>Device</span> <select id="device"></select></label>
+      </div>
+      <div class="subviews" role="group" aria-label="Study views">
+        <button id="reference" type="button">Interactive reference</button><button id="motion" type="button">Recording</button>
+        <button id="markers" type="button">Image measurements</button><button id="canvas" type="button">Component canvas</button>
+      </div>
+      <section id="media" class="media" aria-labelledby="scene-title"></section>
+      <p id="handoff-status" role="status" hidden></p>
+      <section id="inspector" hidden aria-labelledby="pair-title"><header><label for="marker-select">Measured element</label><select id="marker-select"></select></header>
+        <h3 id="pair-title"></h3><p id="pair-status" role="status"></p>
+        <button id="pair-locate" type="button" hidden>Locate this element in 03</button>
+        <table id="pair-table"><thead><tr><th scope="col">Property</th><th scope="col">Reference</th><th scope="col">Application</th></tr></thead><tbody></tbody></table>
+      </section>
+      <aside class="scene-notes"><h2 id="scene-title" aria-live="polite"></h2><div class="notes"><p id="observed"></p><p id="application"></p></div>
+      <details id="evidence"><summary>Measurements &amp; evidence</summary><p></p></details>
+      <div class="tools"><a id="standalone" target="_blank" rel="noopener" hidden></a><a id="live" target="_blank" rel="noopener" hidden>Open application ↗</a></div>
+      </aside>
+    </article></div>
+  </div>
+</main>
+</body></html>
