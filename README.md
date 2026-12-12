@@ -4,7 +4,7 @@
 
 ## 安装
 
-从 [Releases](https://github.com/lililaliang/extract-taste/releases) 下载 `extract-taste-project.zip`。解压后，将整个 `extract-taste` 文件夹放入个人的 `~/.codex/skills/` 或项目的 `.agents/skills/`。
+[下载最新版技能包](https://github.com/lililaliang/extract-taste/releases/latest/download/extract-taste-project.zip)。解压后，将整个 `extract-taste` 文件夹放入个人的 `~/.codex/skills/` 或项目的 `.agents/skills/`。
 
 在 Codex 里可以这样使用：
 

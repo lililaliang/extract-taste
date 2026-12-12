@@ -12,6 +12,8 @@ At the default entry, use the actual controls to open and close a menu, change a
 
 ## Choose the command for the artifact
 
+For collection pages, apply the [catalog coverage and result checks](references/catalog.md) to 01 and 03 using each page’s own product list. Use the normal controls at each supported breakpoint. Compare the full sequence of result IDs and the displayed prices with expectations derived from the captured catalog, including later batches. Verify [every mobile category destination](references/visual-review.md#responsive-carousel) by touch.
+
 Run the commands with Node.js 18 or later and a recent Chromium-family browser that supports modern headless mode and `Element.checkVisibility`. No npm package is required. Set `CHROME_PATH` to the browser executable if auto-discovery misses it. A headless browser still needs permission to launch. A missing browser or denied launch is a setup failure, not a visual result.
 
 - `node "$SKILL_DIR/measure.mjs" page <url> <fresh-directory>` captures the scroll surface at 1440 × 900, 768 × 1024 and 390 × 844. The last preset uses Chromium touch emulation. For other widths repeat `--viewport name=WIDTHxHEIGHT[:touch]`, e.g. `--viewport compact=700x900 --viewport phone=375x812:touch`. Specifying viewports replaces the defaults. Inspect `coverage.json` and the last image at each width. Exit 2 means at least one surface did not reach its observed end; a cap such as `--screens 1` is useful for previews. Effective layout/content widths are recorded separately from requested dimensions.
@@ -73,4 +75,4 @@ The check operates local file or loopback pages. Thumbnail controls may include 
 
 ## 03 换产品或工作台换案例后
 
-按[应用页定稿检查](references/application.md)重测本次版本。原始采样与目标采样分别保留来源和日期。按[网站库布局](references/site-library.md)在相同设备与步骤比较新旧两个案例。记录实际点击的入口与看见的结果。
+按[应用页定稿检查](references/application.md)重测本次版本。原始采样与目标采样分别保留来源和日期。按[网站库布局](references/site-library.md)在相同设备与步骤比较新旧两个案例。记录实际点击的入口与看见的结果。换素材或页脚文案时，执行[图框、卡高和末行复测](references/visual-review.md#replacement-layout)。有视频轮播或分类轨道时，执行[平板逐款播放与手机分类实点](references/visual-review.md#responsive-carousel)，将各款的播放结果和各卡的实际目的页写入该案例的验收记录。
